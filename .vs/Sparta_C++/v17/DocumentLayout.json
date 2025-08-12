@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lee Donggyu\\source\\repos\\Sparta_C\u002B\u002B\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{963D7CCB-7FD1-4ADB-8406-B68BFD71834F}|Sparta_C\u002B\u002B.vcxproj|C:\\Users\\Lee Donggyu\\source\\repos\\Sparta_C\u002B\u002B\\PlayerStatus.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{963D7CCB-7FD1-4ADB-8406-B68BFD71834F}|Sparta_C\u002B\u002B.vcxproj|solutionrelative:PlayerStatus.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlayerStatus.cpp",
+              "DocumentMoniker": "C:\\Users\\Lee Donggyu\\source\\repos\\Sparta_C\u002B\u002B\\PlayerStatus.cpp",
+              "RelativeDocumentMoniker": "PlayerStatus.cpp",
+              "ToolTip": "C:\\Users\\Lee Donggyu\\source\\repos\\Sparta_C\u002B\u002B\\PlayerStatus.cpp",
+              "RelativeToolTip": "PlayerStatus.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-12T08:35:50.513Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
